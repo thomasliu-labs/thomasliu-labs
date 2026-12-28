@@ -36,4 +36,12 @@ hands-on labs, troubleshooting experiences and learning journey.
 
 ---
 
+## 📚 Table of Contents
+
+| No. | Section | Topics |
+|-----|---------|--------|
+| 01 | [Network Fundamentals](./01-network-fundamentals/) | OSI, TCP/IP, Ethernet, IPv4, IPv6 |
+
+---
+
 > Learn it. Lab it. Document it.
